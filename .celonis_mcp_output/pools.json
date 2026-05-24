@@ -1,0 +1,34 @@
+[
+  {
+    "id": "667a9a69-41cd-4c44-915c-0a6c85185f78",
+    "name": "Financial Innovations"
+  },
+  {
+    "id": "2047fd86-f6e0-44dc-973c-84c36ed25711",
+    "name": "FinSentry"
+  },
+  {
+    "id": "b924e0a8-c38e-4b1b-a62b-85ee9c8c291c",
+    "name": "Incident Management"
+  },
+  {
+    "id": "b4e6ae89-8b6b-48e2-b69b-9e518d9857dd",
+    "name": "Azure Databricks"
+  },
+  {
+    "id": "1f548e89-7555-4ea4-b8e8-7901e2bd49d3",
+    "name": "O2C"
+  },
+  {
+    "id": "55eb0b70-e636-42b5-af2d-a00085327270",
+    "name": "P2P"
+  },
+  {
+    "id": "4da2fc47-a26c-44e4-bfa3-de615434e359",
+    "name": "CareFlow"
+  },
+  {
+    "id": "ae6aa5c8-b330-454b-a297-e3f0dcd17d6a",
+    "name": "ITSM"
+  }
+]

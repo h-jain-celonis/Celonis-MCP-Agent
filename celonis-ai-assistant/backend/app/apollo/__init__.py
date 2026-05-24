@@ -1,0 +1,1 @@
+"""Celoskills Apollo capability bridge."""

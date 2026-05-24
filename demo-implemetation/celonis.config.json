@@ -1,0 +1,6 @@
+{
+  "celonis": {
+    "team_url": "https://celonis-9ikthi.eu-1.celonis.cloud",
+    "api_key_env_var": "CELONIS_API_KEY"
+  }
+}

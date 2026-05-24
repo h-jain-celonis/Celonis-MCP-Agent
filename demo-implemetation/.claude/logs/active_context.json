@@ -1,0 +1,21 @@
+{
+  "logging_session_id": "271ec866-71b7-4942-ac2f-4def9b32f7e9",
+  "instance_id": "https://celonis-9ikthi.eu-1.celonis.cloud",
+  "user_id": "9d51149a-b766-5d70-bfbd-56cbce88379a",
+  "apollo_identity_source": "config",
+  "claude_code_session_id": "9af1d11c-97c8-4f87-bf1f-a6719001fccc",
+  "started_at": "2026-05-21T11:39:01.685874+00:00",
+  "previous_logging_session_id": null,
+  "apollo_metadata": {
+    "commit_sha": null,
+    "commit_sha_short": null,
+    "branch": null,
+    "commit_date": null,
+    "dirty": null,
+    "resolver_source": "unknown"
+  },
+  "last_walked": {
+    "parent_dir": "/private/tmp/claude-502/-Users-h-jain-Desktop-Claude-MCP/9af1d11c-97c8-4f87-bf1f-a6719001fccc/tasks",
+    "resolved": null
+  }
+}

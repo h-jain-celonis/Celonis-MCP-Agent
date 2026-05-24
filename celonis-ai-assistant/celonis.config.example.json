@@ -1,0 +1,11 @@
+{
+  "team_url": "https://your-team.your-region.celonis.cloud",
+  "data_pool_id": "replace-with-data-pool-id",
+  "data_model_id": "replace-with-data-model-id",
+  "studio_package_id": "replace-with-studio-package-id",
+  "backend": {
+    "deployment": {
+      "environment": "development"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: celonis-ai-assistant-config
+  namespace: celonis-ai-assistant
+data:
+  ENVIRONMENT: "production"
+  FRONTEND_ORIGINS: "https://assistant.example.com"
+  REDIS_URL: "redis://redis:6379/0"
+  CLAUDE_PRIMARY_MODEL: "claude-sonnet-4-5-20250929"
+  CLAUDE_DEEP_REASONING_MODEL: "claude-opus-4-5-20251101"
+  CLAUDE_CODE_USE_BEDROCK: "0"
+  AWS_REGION: "us-east-1"
+  ANTHROPIC_DEFAULT_OPUS_MODEL: ""
+  ANTHROPIC_DEFAULT_SONNET_MODEL: ""
+  ANTHROPIC_MODEL: ""
+  BACKEND_URL: "http://backend:8000"

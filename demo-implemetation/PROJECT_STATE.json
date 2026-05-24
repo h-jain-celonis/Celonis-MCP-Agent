@@ -1,0 +1,24 @@
+{
+  "project_name": "demo-implemetation",
+  "migration_type": "rubberband",
+  "rubberband_migration": {
+    "status": "not_started",
+    "pool_id": null,
+    "migration_id": null,
+    "target_pool_id": null,
+    "transpile_counts": {
+      "total": 0,
+      "transpiled": 0,
+      "transpile_error": 0,
+      "unchanged": 0,
+      "skipped_empty": 0
+    },
+    "validation_counts": {
+      "total": 0,
+      "passed": 0,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "last_updated": "2026-05-24"
+}
